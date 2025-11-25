@@ -1,0 +1,4 @@
+mkdir logs
+chmod 755 logs
+touch logs/wa_messages.log
+chmod 666 logs/wa_messages.log
